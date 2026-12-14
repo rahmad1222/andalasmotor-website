@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2048 681" role="img" aria-labelledby="title desc">
+<title id="title">Andalas Motor — Spesialis Tune Up</title><desc id="desc">Logo hitam ANDALAS dengan aksen swoosh merah, lima speed bar kuning hingga oranye, dan tagline Spesialis Tune Up.</desc>
+<rect width="2048" height="681" fill="#fff"/>
+<g fill="#050505" font-family="Arial Black,Arial,sans-serif" font-style="italic" font-weight="900" letter-spacing="-22">
+<text x="92" y="356" font-size="302" textLength="1840" lengthAdjust="spacingAndGlyphs">ANDALAS</text>
+</g>
+<path d="M84 409 C230 330 402 294 545 300 C385 326 233 390 112 450 Z" fill="#ed1c24"/>
+<g transform="translate(80 449) skewX(-23)">
+<rect x="0" y="0" width="135" height="104" fill="#fff000"/>
+<rect x="150" y="0" width="135" height="104" fill="#ffc900"/>
+<rect x="300" y="0" width="135" height="104" fill="#ffad00"/>
+<rect x="450" y="0" width="135" height="104" fill="#f78300"/>
+<rect x="600" y="0" width="135" height="104" fill="#ef4b00"/>
+</g>
+<text x="835" y="557" fill="#050505" font-family="Arial Black,Arial,sans-serif" font-style="italic" font-weight="900" font-size="144" letter-spacing="-7">Spesialis Tune Up</text>
+</svg>
